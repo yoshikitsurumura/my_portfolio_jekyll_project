@@ -1,0 +1,8 @@
+- title: "採用管理CLI & Webアプリケーション"
+  description: "Python (CLI) およびFlask (Web) で開発した、SQLiteデータベースと連携する候補者情報の一元管理・ステータス追跡システム。"
+
+- title: "英語コーチングAI Bot (Discord)"
+  description: "Googleスプレッドシートをナレッジベースとした、Discord連携AIチャットボット。sentence-transformersによる意味検索・複数回答提示機能を実装。"
+
+- title: "LINE AIチャットボット"
+  description: "Gemini APIを活用した、LINE Messaging API連携のAIチャットボット。特定業種向け情報提供に特化し、Renderでデプロイ。"

@@ -1,0 +1,31 @@
+title: "CraneAI | AIと業務効率化で未来を創る"
+description: "AIと業務効率化でビジネスを革新。チャットボット、自動化ツール、Webアプリ開発で生産性向上を支援。無料相談受付中。"
+baseurl: "/my_portfolio_jekyll_project" # GitHub Pagesでホスティングする場合のサブディレクトリ名
+url: "https://yoshikitsurumura.github.io" # サイトのルートURL
+author: "Yoshiki Tsurumura"
+
+# SNSリンク
+github_url: "https://github.com/yoshikitsurumura"
+twitter_url: "https://x.com/atamahakidashi"
+linkedin_url: "javascript:void(0)" # LinkedInのURLを適切に設定してください
+
+# ヒーローセクション
+hero:
+  title: "ビジネスを革新する。AIと業務効率化でよりスマートな未来へ。"
+  subtitle: "教育現場での豊富な経験と、最先端のAI技術を融合。非エンジニアだからこそわかる「本当に使える」ソリューションを提供します。"
+  cta_text: "無料相談はこちら"
+
+# Jekyll設定
+markdown: kramdown
+highlighter: rouge
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# ビルド設定
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - .jekyll-cache

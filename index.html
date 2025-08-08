@@ -1,0 +1,112 @@
+---
+layout: default
+title: "CraneAI | AIと業務効率化で未来を創る"
+description: "AIと業務効率化でビジネスを革新。チャットボット、自動化ツール、Webアプリ開発で生産性向上を支援。無料相談受付中。"
+---
+
+<!-- ヒーローセクション -->
+<section id="hero">
+    <div class="container">
+        <div class="hero-content-wrapper">
+            <video autoplay muted loop id="hero-video">
+                <source src="{{ '/assets/videos/hero-video.mp4' | relative_url }}" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="hero-content">
+                <h2><span class="highlight no-break">{{ site.hero.title }}</span></h2>
+                <p>{{ site.hero.subtitle }}</p>
+                <a href="#contact" class="btn">{{ site.hero.cta_text }}</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- サービスセクション -->
+<section id="services" class="section-bg">
+    <div class="container">
+        <h2>提供<span class="highlight">サービス</span></h2>
+        <div class="service-grid">
+            {% for service in site.data.services %}
+            <div class="service-item">
+                <h3>{{ service.title }}</h3>
+                <p>{{ service.description }}</p>
+                <a href="{{ service.link | relative_url }}" class="btn-small">詳細を見る</a>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- 実績セクション -->
+<section id="achievements">
+    <div class="container">
+        <h2>主な<span class="highlight">実績</span></h2>
+        <div class="achievement-grid">
+            {% for achievement in site.data.achievements %}
+            <div class="achievement-item">
+                <h3>{{ achievement.title }}</h3>
+                <p>{{ achievement.description }}</p>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- プロフィールセクション -->
+<section id="profile" class="section-bg">
+    <div class="container">
+        <h2>私の<span class="highlight">プロフィール</span></h2>
+        <div class="profile-content">
+            <div class="profile-img-container">
+                <img src="{{ site.data.profile.image | relative_url }}" alt="{{ site.data.profile.name }}のプロフィール写真" class="profile-img">
+            </div>
+            <div class="profile-text">
+                <p><strong>{{ site.data.profile.name }}</strong></p>
+                {% for paragraph in site.data.profile.text %}
+                <p>{{ paragraph }}</p>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ビジョンセクション -->
+<section id="vision">
+    <div class="container">
+        <h2>私の<span class="highlight">ビジョン</span></h2>
+        <div class="vision-content">
+            {% for paragraph in site.data.vision.text %}
+            <p>{{ paragraph }}</p>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- お問い合わせセクション -->
+<section id="contact" class="section-bg">
+    <div class="container">
+        <h2><span class="highlight">お問い合わせ</span></h2>
+        <p class="contact-description">AIを活用した業務改善、自動化ツールの開発、Webアプリケーション開発など、お気軽にご相談ください。</p>
+        <form action="https://script.google.com/macros/s/AKfycbxdzSL9eQ6j37nxcFMGOTmevhzRdIwr2L46FfnVqRU5hSSd7MCXFb0fvUD2qwV7c0TRGw/exec" method="POST">
+            <input type="text" name="name" placeholder="お名前" required>
+            <input type="email" name="email" placeholder="メールアドレス" required>
+            <textarea name="message" placeholder="お問い合わせ内容" rows="5" required></textarea>
+            <button type="submit" class="btn">送信</button>
+        </form>
+        <div class="social-links">
+            <p>SNSでも情報発信中！</p>
+            <a href="{{ site.github_url }}" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="{{ site.twitter_url }}" target="_blank" title="X (Twitter)"><i class="fab fa-twitter"></i></a>
+            <a href="{{ site.linkedin_url }}" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </div>
+</section>
+
+<!-- ブログセクション (Coming Soon) -->
+<section class="blog-preview">
+    <h2>最新のブログ記事</h2>
+    <div class="blog-posts">
+        <p>ブログは現在準備中です。お楽しみに！</p>
+    </div>
+    <a href="#" class="view-all-posts">すべての記事を見る</a>
+</section>

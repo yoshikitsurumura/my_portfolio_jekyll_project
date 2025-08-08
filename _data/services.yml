@@ -1,0 +1,11 @@
+- title: "AIチャットボット開発"
+  description: "最新のGemini APIやRAG（Retrieval-Augmented Generation）技術を駆使し、高精度なAIチャットボットを開発。LINEやWebサイトと連携し、24時間365日の顧客対応、社内FAQの自動化、個別最適化された教育支援などを実現します。"
+  link: "ai-chatbot-development.html"
+  
+- title: "業務自動化ツール開発"
+  description: "Google Apps Script (GAS)によるスプレッドシート連携や、Pythonを使ったWebスクレイピング・API連携、RPAツール(UiPath等)の導入支援、n8n等のiPaaS活用まで、お客様の業務に最適な自動化ソリューションをオーダーメイドで構築します。"
+  link: "business-automation-tool.html"
+
+- title: "Webアプリケーション開発"
+  description: "軽量なPythonフレームワークであるFlaskと、SQLiteやPostgreSQL等の最適なデータベースを組み合わせ、セキュアで直感的に使えるWebアプリケーションを開発。採用管理システム等の実績を元に、複雑なデータ管理や業務プロセスを効率化します。"
+  link: "web-app-development.html"
